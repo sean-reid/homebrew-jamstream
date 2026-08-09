@@ -3,7 +3,7 @@
 # Install: brew install --cask sean-reid/jamstream/jamstream
 cask "jamstream" do
   version "0.4.1"
-  sha256 "eec4a893cd0f2ae91161f851f30970220a09a37c59b343f6a752ed71214b546e"
+  sha256 "c090154616f90b4fae1d000e07b9364d8a6a7e0f98ff46bb6ff0d93803bc84ee"
 
   url "https://github.com/sean-reid/jamstream/releases/download/v#{version}/jamstream-app-macos.dmg",
       verified: "github.com/sean-reid/jamstream/"
