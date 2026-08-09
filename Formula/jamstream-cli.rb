@@ -16,13 +16,13 @@ class JamstreamCli < Formula
   on_macos do
     # One universal binary for Apple silicon and Intel.
     url "https://github.com/sean-reid/jamstream/releases/download/v0.4.2/jamstream-cli-macos-universal.tar.gz"
-    sha256 "b4e79d1f71f0712f7516050697f0f085bfb5149a0154f5a0b123735c29a20d9d"
+    sha256 "0c11ec0be4f369e4e401df56e041348bac013ebe7cf58db0914b7829f5aa0558"
   end
 
   on_linux do
     on_intel do
       url "https://github.com/sean-reid/jamstream/releases/download/v0.4.2/jamstream-cli-linux-x86_64.tar.gz"
-      sha256 "0522c02d5350e3babee0b0fca652753bdc9cc4228536be103a5ecff835f30c6b"
+      sha256 "bd96567fec004064f8315b5765cbbaf149e6ebb5e86cdb191327ef1fba9147dd"
     end
     # No arm64 Linux build is published yet; brew falls back to an error
     # rather than installing the wrong architecture.
