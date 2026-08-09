@@ -16,7 +16,7 @@ class JamstreamCli < Formula
   on_macos do
     # One universal binary for Apple silicon and Intel.
     url "https://github.com/sean-reid/jamstream/releases/download/v0.4.2/jamstream-cli-macos-universal.tar.gz"
-    sha256 "36d24c5aa1ee1ada3242caef4305538409706e415c7c94b8f78c43504f46c2d3"
+    sha256 "b4e79d1f71f0712f7516050697f0f085bfb5149a0154f5a0b123735c29a20d9d"
   end
 
   on_linux do
